@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hi, I'm Anjitha AV
 
-<!--
-**anjitha-a-v/anjitha-a-v** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **SOC Analyst** and **Cybersecurity Student** currently pursuing:
 
-Here are some ideas to get you started:
+- **CICSA – Certified IT Infrastructure & Cyber SOC Analyst**
+- **EC-Council CSA – Cybersecurity Analyst (Pursuing)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m building strong fundamentals in:
+- SIEM (Wazuh, Elastic)
+- Windows & Linux Security
+- Sysmon & Event Log Analysis
+- Incident Response Basics
+- Network Security Fundamentals
+- MITRE ATT&CK Understanding
+
+🌱 **Currently learning:**  
+Cybersecurity fundamentals, detection concepts, SIEM basics, and how SOC teams investigate alerts.
+
+💡 **Upcoming Projects:**  
+I will be building beginner-friendly cybersecurity labs and documenting them here.
+
+📫 **Connect with me:**  
+LinkedIn: *your LinkedIn link here*
