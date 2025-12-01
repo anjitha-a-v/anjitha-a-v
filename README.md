@@ -1,23 +1,27 @@
 # 👋 Hi, I'm Anjitha AV
 
-Aspiring **SOC Analyst** and **Cybersecurity Student** currently pursuing:
+Aspiring SOC Analyst with a strong interest in Blue Team security, monitoring, and incident response.  
+Currently pursuing the **CICSA – Certified IT Infrastructure & Cyber SOC Analyst** program and preparing for the **EC-Council CSA** certification.
 
-- **CICSA – Certified IT Infrastructure & Cyber SOC Analyst**
-- **EC-Council CSA – Cybersecurity Analyst (Pursuing)**
+I am building foundational skills through structured training and self-learning, focusing on:
 
-I’m building strong fundamentals in:
-- SIEM (Wazuh, Elastic)
-- Windows & Linux Security
-- Sysmon & Event Log Analysis
-- Incident Response Basics
-- Network Security Fundamentals
-- MITRE ATT&CK Understanding
+- SIEM platforms (Wazuh, Elastic)
+- Windows & Linux security fundamentals
+- Sysmon and event log analysis
+- Incident response workflows
+- Network security concepts
+- MITRE ATT&CK techniques
 
-🌱 **Currently learning:**  
-Cybersecurity fundamentals, detection concepts, SIEM basics, and how SOC teams investigate alerts.
+### 🌱 Learning Roadmap
+I am currently strengthening my SOC fundamentals, understanding attacker techniques, and learning how to analyze and respond to security alerts.
 
-💡 **Upcoming Projects:**  
-I will be building beginner-friendly cybersecurity labs and documenting them here.
+### 🔧 What I plan to build
+Over the coming weeks, I will be creating:
+- SOC practice labs  
+- Basic detection rules  
+- Documentation of my learning progress  
 
-📫 **Connect with me:**  
-LinkedIn: *your LinkedIn link here*
+These projects will be added here as I learn and improve.
+
+### 📫 Connect with me
+LinkedIn: *www.linkedin.com/in/anjitha-a-v*
