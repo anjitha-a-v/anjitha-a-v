@@ -1,27 +1,7 @@
-# 👋 Hi, I'm Anjitha AV
+About Me
 
-Aspiring SOC Analyst with a strong interest in Blue Team security, monitoring, and incident response.  
-Currently pursuing the **CICSA – Certified IT Infrastructure & Cyber SOC Analyst** program and preparing for the **EC-Council CSA** certification.
+Hi, I'm **Anjitha**, a **Cybersecurity Researcher** with a strong interest in **Security Operations Center (SOC)**, **Penetration Testing**, **Threat Detection**, and **AI-driven Security Automation**.
 
-I am building foundational skills through structured training and self-learning, focusing on:
+I enjoy researching emerging cyber threats, building practical security tools, and developing solutions that strengthen both offensive and defensive security operations. My areas of interest include web application security, network security, vulnerability assessment, digital forensics, threat intelligence, SIEM, incident response, and the integration of artificial intelligence into cybersecurity.
 
-- SIEM platforms (Wazuh, Elastic)
-- Windows & Linux security fundamentals
-- Sysmon and event log analysis
-- Incident response workflows
-- Network security concepts
-- MITRE ATT&CK techniques
-
-### 🌱 Learning Roadmap
-I am currently strengthening my SOC fundamentals, understanding attacker techniques, and learning how to analyze and respond to security alerts.
-
-### 🔧 What I plan to build
-Over the coming weeks, I will be creating:
-- SOC practice labs  
-- Basic detection rules  
-- Documentation of my learning progress  
-
-These projects will be added here as I learn and improve.
-
-### 📫 Connect with me
-LinkedIn: *www.linkedin.com/in/anjitha-a-v*
+This repository showcases my projects, research, and hands-on experiments as I continue learning, building, and contributing to the cybersecurity community through practical development and security research.
